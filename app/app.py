@@ -82,3 +82,22 @@ else:
             with col2:
                 st.write("**Результат по столбцам:**")
                 st.write(m['result_data'])
+# --- Модуль интеллектуального анализа данных (Уровень 3) ---
+st.divider()
+st.subheader("Интеллектуальный анализ данных")
+if matrices_data:
+    # Собираем все элементы всех матриц в один список
+    all_elements = []
+    for m in matrices_data:
+        for row in m['data']:
+            all_elements.extend(row)
+            
+    df = pd.DataFrame(all_elements, columns=["Значения"])
+    
+    col1, col2 = st.columns(2)
+    with col1:
+        st.write("**Статистика по всем введенным числам:**")
+        st.write(df.describe())
+    with col2:
+        st.write("**Сумма всех элементов:**")
+        st.write(df["Значения"].sum())
