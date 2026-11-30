@@ -1,7 +1,2 @@
-*.tmp
-*.log
-build/
-dist/
-.env
-venv/
-__pycache__/
+crm_sync.log
+.pytest_cache/
