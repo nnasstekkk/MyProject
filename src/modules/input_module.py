@@ -15,7 +15,7 @@ def input_matrix():
         matrix.append(row)
     
     data = {"n": n, "m": m, "matrix": matrix}
-    with open("data_input.json", "w", encoding="utf-8") as f:
+    with open("data_input_new.json", "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
     
     print("[input_module] Данные сохранены в data_input.json")
